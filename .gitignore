@@ -1,0 +1,3 @@
+# .gitignore 파일명
+/node_modules
+/.vscode
